@@ -1,0 +1,15 @@
+$engine: 3
+name: NODE7 Input
+version: 1.0.8
+author: NODE7 Development Studios
+description: Standalone NODE7 old-school book input resource with physical category pages and tick-list selectors.
+tasks:
+  - action: download_github
+    src: https://github.com/Node7Developement/node7-input
+    ref: main
+    dest: ./resources/[node7]/node7-input
+  - action: append_to_file
+    file: ./server.cfg
+    text: |
+      exec @node7-input/permissions.cfg
+      ensure node7-input
