@@ -1,6 +1,6 @@
 CreateThread(function()
     Wait(500)
-    print('^2[node7-input]^7 Parchment input loaded.')
+    print('^2[node7-input]^7 Parchment input v1.1.0 loaded.')
 end)
 
 -- ACE is handled by RedM command restriction using command.inputtest.

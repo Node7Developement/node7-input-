@@ -5,8 +5,8 @@ rdr3_warning 'I acknowledge that this is a prerelease build of RedM, and I am aw
 
 name 'node7-input'
 author 'NODE7 Development Studios'
-description 'Standalone NODE7 RedM old-school book input system with physical categories, page turning, and tick-list selectors.'
-version '1.0.8'
+description 'Standalone NODE7 RedM old-school book input system with expanded category presets, review-gated submission, and shared inventory item images.'
+version '1.1.0'
 
 lua54 'yes'
 

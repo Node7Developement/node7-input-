@@ -1,8 +1,8 @@
 $engine: 3
 name: NODE7 Input
-version: 1.0.8
+version: 1.1.0
 author: NODE7 Development Studios
-description: Standalone NODE7 old-school book input resource with physical category pages and tick-list selectors.
+description: Standalone NODE7 old-school book input resource with category presets, page-review submission gating, and shared inventory item images.
 tasks:
   - action: download_github
     src: https://github.com/Node7Developement/node7-input
